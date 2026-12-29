@@ -1,0 +1,12 @@
+{
+  "contexts": 34,
+  "audits": 6460,
+  "requests": 83538,
+  "detections": 4095,
+  "seed": 137,
+  "budget": 24,
+  "reference": "RF",
+  "trace_match": true,
+  "answer_match": true,
+  "decision_match": true
+}

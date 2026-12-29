@@ -1,0 +1,34 @@
+# Generated outputs and downloaded archives
+/data/
+/work/
+*.zip
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.pth
+*.ckpt
+*.safetensors
+*.log
+
+# Python and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx

@@ -1,0 +1,131 @@
+{
+  "stages": {
+    "dev": {
+      "label": "Initial comparison",
+      "archives": 6,
+      "requires": null,
+      "summary": "results.csv"
+    },
+    "tune": {
+      "label": "Schedule search",
+      "archives": 6,
+      "requires": "dev",
+      "summary": "summary.csv"
+    },
+    "plan": {
+      "label": "Joint selection",
+      "archives": 6,
+      "requires": "dev",
+      "summary": "summary.csv"
+    },
+    "pilot": {
+      "label": "Independent pilot",
+      "archives": 18,
+      "requires": "dev",
+      "summary": "summary.csv"
+    },
+    "main": {
+      "label": "Main evaluation",
+      "archives": 306,
+      "requires": "dev",
+      "summary": "summary.csv"
+    },
+    "stress": {
+      "label": "Sensitivity analysis",
+      "archives": 102,
+      "requires": "main",
+      "subset": "_137_RF.npz",
+      "summary": "stress.csv.gz"
+    },
+    "replay": {
+      "label": "One-bit replay",
+      "archives": 0,
+      "requires": "main",
+      "subset": "_137_RF.npz",
+      "summary": "verified.json"
+    },
+    "probe": {
+      "label": "Additional controls",
+      "archives": 306,
+      "requires": "main",
+      "summary": "paired.csv.gz"
+    }
+  },
+  "main": {
+    "contexts": 34,
+    "seeds": [
+      137,
+      191,
+      263
+    ],
+    "references": [
+      "RF",
+      "LR",
+      "GB"
+    ],
+    "target_learner_bank": [
+      "RF",
+      "ET",
+      "LR",
+      "GB"
+    ],
+    "budgets": [
+      2,
+      16
+    ],
+    "cut_count": 19,
+    "pool": 128,
+    "call_limit": 24,
+    "censored": 25,
+    "substitutions": 8,
+    "controls": [
+      "null",
+      "monotone"
+    ],
+    "methods": [
+      "Random",
+      "DeepGini",
+      "AKH",
+      "kCenter",
+      "QBC",
+      "FBI",
+      "FBImax",
+      "EC2",
+      "GBS",
+      "DK",
+      "NoShift",
+      "Median",
+      "NoEarly",
+      "GateScope"
+    ],
+    "planner": {
+      "rho": 0.85,
+      "width": 0.22,
+      "shift": 1,
+      "mode": "joint",
+      "cap": 3,
+      "shadows": 8,
+      "cut_grid": 64
+    },
+    "bootstrap": {
+      "replicates": 10000,
+      "seed": 5119,
+      "primary": "GateScope minus FBI",
+      "clusters": 29
+    }
+  },
+  "probe": [
+    "Own",
+    "Greedy",
+    "Split",
+    "Fixed",
+    "One",
+    "Four",
+    "Half",
+    "Double",
+    "Cert1",
+    "Cert2",
+    "Cert4",
+    "Hybrid"
+  ]
+}

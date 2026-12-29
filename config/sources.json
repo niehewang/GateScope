@@ -1,0 +1,16 @@
+{
+  "apache": {
+    "repository": "hosseinkshvrz/apachejit",
+    "revision": "ddfd547ff8e3d3725f6a1fd0f177c0ebe085a4b5",
+    "original_zip_sha256": "11544ffca3b004fc5c61c1f41b5f9d1546d85899fd27b8b065418b5eaf8625e3",
+    "members": 62,
+    "uncompressed_bytes": 137498830
+  },
+  "benchmark": {
+    "repository": "awsm-research/Large-Defect-Prediction-Benchmark",
+    "revision": "0d40a69f047d4f508f92e196b514a47bfa653da1",
+    "original_zip_sha256": "4c4e9da389a1c7e7a2a5c8e70063b43d24bc3c8229cb242630ee8b0040b05958",
+    "members": 245,
+    "uncompressed_bytes": 518191227
+  }
+}

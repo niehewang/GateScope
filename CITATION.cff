@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: software
+title: GateScope
+message: "Please cite this software and specify the revision used."
+authors:
+  - family-names: Nie
+    given-names: Hewang
+  - family-names: Yuan
+    given-names: Xuemei
+abstract: >-
+  GateScope tests whether a fixed threshold on a registered defect predictor
+  can explain binary release decisions. The software includes a query planner,
+  a one-bit replay service, deterministic inversion tests and paired analyses.
+keywords:
+  - software testing
+  - defect prediction
+  - regression testing
+  - model verification

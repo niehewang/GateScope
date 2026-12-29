@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# The scientific manifest checks exact bytes, including legacy line endings.
+/reference/** -text
+/config/sources.json -text
+*.gz binary
